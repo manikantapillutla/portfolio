@@ -1,0 +1,77 @@
+.links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.menuButton {
+  display: none;
+  border: none;
+  background: transparent;
+  padding: 6px;
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.menuIcon {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menuIcon span {
+  width: 20px;
+  height: 2px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.overlay {
+  position: fixed;
+  inset: 56px 12px auto;
+  z-index: 40;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.overlayOpen {
+  pointer-events: auto;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.overlayNav {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: radial-gradient(circle at 0 0, rgba(99, 102, 241, 0.3), transparent 55%),
+    rgba(7, 10, 19, 0.96);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.6);
+}
+
+.overlayLink {
+  padding: 8px 10px;
+  border-radius: 10px;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.overlayLinkActive {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 720px) {
+  .links {
+    display: none;
+  }
+  .menuButton {
+    display: inline-flex;
+  }
+}
+

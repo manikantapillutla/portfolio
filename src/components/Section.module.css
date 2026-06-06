@@ -1,0 +1,34 @@
+.section {
+  /* Full-height section so only one shows at a time */
+  min-height: calc(100vh - var(--nav-h));
+  display: grid;
+  align-items: center;
+  padding: 40px 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.inner {
+  padding: 0;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+}
+
+.hint {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 0.98rem;
+}
+
