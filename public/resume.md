@@ -1,86 +1,22 @@
-# Manik - Java Full Stack Developer
+# Manikanta Pillutla — Java Full Stack Developer
 
-## Contact Information
-- **Email:** manijavadeveloper99@gmail.com
-- **Location:** India (Remote)
-- **Available for:** Freelance • Internship • Full-time
+manikantapillutla9@gmail.com | Andhra Pradesh, India | https://github.com/manipillutla
 
-## Professional Summary
-Java Full Stack Developer with 2+ years of professional experience in designing, developing, and deploying scalable web applications using Spring Boot, React.js, and modern cloud technologies. Expertise in building RESTful APIs, microservices architecture, and responsive front-end interfaces with a strong focus on performance, security, and user experience.
+**Resume:** [PDF](Manikanta_Pillutla_Resume.pdf)
 
-## Work Experience
+## Summary
+Approximately 1 year and 9 months of full-time software development experience followed by independent development and small-scale freelance projects. Java, Spring Boot, React, REST APIs, relational databases, integration, automated testing and cloud deployment.
 
-### Java Full Stack Developer | Tech Solutions Inc. | 2022 — Present
-- Developed and maintained 5+ production applications using Spring Boot and React.js, serving 10,000+ users daily
-- Designed and implemented RESTful APIs with 99.9% uptime, improving system performance by 40%
-- Led microservices architecture migration, reducing deployment time by 60% and improving scalability
-- Implemented comprehensive testing strategies, reducing bugs by 75% and improving code coverage to 85%
+## Professional experience
+- **Freelance Full Stack Developer — Independent / self-employed** (July 2026–Present). Focused on independent software development and small-scale freelance projects; designed, implemented, tested and deployed CivicConnect.
+- **Software Developer — Slope Rate Techno Private Limited** (October 2024–July 2026). B2B Uniform Store (healthcare e-commerce) and enterprise healthcare applications: Java/Spring Boot, React, REST APIs, SAP order tracking, embroidery, checkout, allowance approvals, cXML, SQL, Spring Batch, Flyway, testing, troubleshooting and CI/CD.
+- **Software Intern — Slope Rate Techno Private Limited** (February 2024–September 2024). Java/Spring Boot APIs, JPA, databases, testing, Git and API documentation. Separate from full-time employment.
 
-### Junior Java Developer | Digital Innovations Ltd. | 2021 — 2022
-- Contributed to enterprise Java applications using Spring Boot and Hibernate
-- Developed REST APIs and integrated third-party services for payment processing
-- Participated in agile development process and code reviews
-- Optimized database queries, improving application performance by 30%
-
-## Technical Skills
-
-### Backend
-- **Languages:** Java, JavaScript, TypeScript
-- **Frameworks:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate
-- **Architecture:** Microservices, REST APIs, Monolith
-- **Testing:** JUnit, Mockito
-
-### Frontend
-- **Frameworks:** React.js, Redux
-- **Languages:** JavaScript, TypeScript, HTML5, CSS3
-- **Styling:** Tailwind CSS, CSS3
-- **Testing:** Jest, React Testing Library
-
-### Databases
-- **Relational:** MySQL, PostgreSQL
-- **NoSQL:** MongoDB, Redis
-- **ORM:** JPA, Hibernate
-
-### Tools & DevOps
-- **Version Control:** Git
-- **Build Tools:** Maven, Gradle
-- **CI/CD:** Jenkins, Docker
-- **API Testing:** Postman
-- **IDE:** IntelliJ IDEA
-
-### Cloud & Deployment
-- **Cloud:** AWS
-- **Services:** AWS EC2, AWS S3, AWS RDS
-- **Deployment:** Firebase, Vercel, Netlify
-
-## Projects
-
-### E-Commerce Platform
-Full-stack e-commerce solution with Spring Boot backend, React frontend, secure payment integration, and real-time inventory management.
-**Technologies:** Java, Spring Boot, React.js, MySQL, Redis, Stripe API
-
-### Employee Management System
-Enterprise-grade HR management system with microservices architecture, role-based access control, and comprehensive reporting dashboard.
-**Technologies:** Java, Spring Boot, Microservices, PostgreSQL, React, JWT
-
-### Real-Time Chat Application
-Scalable chat platform with WebSocket support, message encryption, and mobile-responsive design using Spring Boot and React.
-**Technologies:** Java, Spring Boot, WebSocket, React.js, MongoDB, Socket.io
+## Featured independent project: CivicConnect
+Citizen Services & Grievance Management Portal. Java 21, Spring Boot, React, TypeScript, PostgreSQL, Flyway, JWT, Docker, Render and Neon. Four role-based workspaces, complaint routing, assignment, SLA monitoring, workflow, audit history and reporting.
+- Live: https://citizen-services-grievance-portal.onrender.com/
+- Source: https://github.com/manipillutla/citizen-services-grievance-portal
+- Other personal work: Employee Management Backend, Java/Spring Boot, MySQL and Swagger.
 
 ## Education
-**Bachelor of Technology in Computer Science**
-*University Name* | 2017 — 2021
-
-## Certifications
-- **Oracle Certified Java Programmer** (2021)
-- **AWS Certified Cloud Practitioner** (2022)
-
-## Languages
-- **English:** Professional Working Proficiency
-- **Hindi:** Native Proficiency
-
-## Interests
-- Open source contributions
-- Learning new technologies
-- Problem-solving and coding challenges
-- Technical blogging
+B.Tech, Computer Science and Engineering, Prasad V. Potluri Siddhartha Institute of Technology, Vijayawada (2019–2023). CGPA 8.17/10.

@@ -1,115 +1,32 @@
-import { type RefObject } from 'react'
-import { portfolio } from '../data/portfolio'
-import { useReveal } from '../hooks/useReveal'
-import type { SectionId } from '../sections'
+import { civicConnect, portfolio } from '../data/portfolio'
 
-type Props = {
-  onNavigate: (id: SectionId) => void
-}
-
-export function Hero({ onNavigate }: Props) {
-  const ref = useReveal({ rootMargin: '0px 0px -15% 0px', threshold: 0.15 })
-
+export function Hero() {
   return (
-    <header id="home" className="hero sophisticated-hero">
-      <div className="hero-background">
-        <div className="floating-elements">
-          <div className="floating-orb orb-1"></div>
-          <div className="floating-orb orb-2"></div>
-          <div className="floating-orb orb-3"></div>
-          <div className="floating-orb orb-4"></div>
-          <div className="geometric-grid"></div>
-          <div className="particle-field"></div>
+    <section id="home" className="container hero">
+      <div className="hero-copy">
+        <p className="availability"><span aria-hidden="true" />{portfolio.availableFor}</p>
+        <h1>{portfolio.name.split(' ')[0]}<br />{portfolio.name.split(' ').slice(1).join(' ')}<span className="accent">.</span></h1>
+        <p className="hero-role">{portfolio.headline}</p>
+        <p className="hero-description">Building Java services, secure REST APIs and responsive web applications across full-time engineering and freelance projects.</p>
+        <div className="hero-actions">
+          <a className="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a className="button button-outline" href="#resume">View Resume</a>
         </div>
-        <div className="gradient-overlay"></div>
+        <div className="hero-meta"><span>Based in {portfolio.location}</span><span aria-hidden="true">·</span><a href={portfolio.github} target="_blank" rel="noreferrer">GitHub ↗</a><span aria-hidden="true">·</span><a href={'mailto:' + portfolio.email}>Email ↗</a></div>
       </div>
-      
-      <div className="container">
-        <div ref={ref as unknown as RefObject<HTMLDivElement>} className="hero-container">
-          <div className="hero-content-centered">
-            <div className="hero-main-content">
-              <div className="hero-badge-container">
-                <div className="sophisticated-badge">
-                  <div className="badge-glow"></div>
-                  <div className="badge-content">
-                    <span className="badge-icon">🚀</span>
-                    <span className="badge-text">Available for Java Projects</span>
-                  </div>
-                  <div className="badge-pulse"></div>
-                </div>
-              </div>
-
-              <div className="hero-title-section">
-                <h1 className="hero-title-sophisticated">
-                  <span className="title-line-1">Manikanta Pillutla</span>
-                  <span className="title-line-2">Java Full Stack Developer</span>
-                  {/* <span className="title-line-3">with 2+ Years Experience</span> */}
-                </h1>
-                
-                <div className="title-decoration">
-                  <div className="deco-line-left"></div>
-                  <div className="deco-dot"></div>
-                  <div className="deco-line-right"></div>
-                </div>
-              </div>
-
-              <div className="hero-subtitle-section">
-                <p className="hero-subtitle-sophisticated">
-                  <span className="location-symbol">📍</span>
-                  <span className="location-text">{portfolio.location}</span>
-                  <span className="separator">•</span>
-                  <span className="experience-symbol">💼</span>
-                  <span className="name-text">2+ Years Experience</span>
-                </p>
-              </div>
-
-              
-              <div className="hero-actions-sophisticated">
-                <button
-                  type="button"
-                  className="hero-action-btn primary-action"
-                  onClick={() => onNavigate('projects')}
-                >
-                  <div className="btn-content">
-                    <span className="btn-icon">🚀</span>
-                    <span className="btn-text">View Projects</span>
-                    <div className="btn-shimmer"></div>
-                  </div>
-                  <div className="btn-glow"></div>
-                </button>
-                
-                <button 
-                  type="button" 
-                  className="hero-action-btn secondary-action" 
-                  onClick={() => onNavigate('contact')}
-                >
-                  <div className="btn-content">
-                    <span className="btn-icon">💬</span>
-                    <span className="btn-text">Get In Touch</span>
-                    <div className="btn-shimmer"></div>
-                  </div>
-                  <div className="btn-glow"></div>
-                </button>
-                
-                {portfolio.links.secondary?.[0] && (
-                  <button 
-                    className="hero-action-btn tertiary-action" 
-                    onClick={() => onNavigate('resume')}
-                  >
-                    <div className="btn-content">
-                      <span className="btn-icon">📄</span>
-                      <span className="btn-text">{portfolio.links.secondary[0].label}</span>
-                      <div className="btn-shimmer"></div>
-                    </div>
-                    <div className="btn-glow"></div>
-                  </button>
-                )}
-              </div>
-            </div>
-          </div>
+      <aside className="hero-project" aria-label="Featured CivicConnect architecture">
+        <div className="feature-top"><span>Featured project</span><span className="live-chip"><span aria-hidden="true" />Deployed</span></div>
+        <div className="feature-title">{civicConnect.title}<span>.</span></div>
+        <p>Citizen Services &amp; Grievance Management Portal</p>
+        <div className="architecture" role="img" aria-label="React and TypeScript frontend, Spring Boot and Spring Security API, Neon PostgreSQL database, deployed together on Render">
+          <div className="arch-row"><span className="arch-icon">UI</span><div><strong>React + TypeScript</strong><small>Role-based workspaces</small></div><span className="arch-side">Frontend</span></div>
+          <div className="arch-link" aria-hidden="true">↓</div>
+          <div className="arch-row arch-accent"><span className="arch-icon">API</span><div><strong>Spring Boot + Security</strong><small>REST, routing &amp; workflow</small></div><span className="arch-side">Backend</span></div>
+          <div className="arch-link" aria-hidden="true">↓</div>
+          <div className="arch-row"><span className="arch-icon">DB</span><div><strong>Neon PostgreSQL</strong><small>18 Flyway migrations</small></div><span className="arch-side">Database</span></div>
         </div>
-      </div>
-    </header>
+        <div className="feature-bottom"><span>Docker · Render · Neon</span><a href="#civicconnect-preview">View app preview ↗</a></div>
+      </aside>
+    </section>
   )
 }
-

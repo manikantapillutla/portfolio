@@ -1,12 +1,9 @@
-export type SectionId = 'home' | 'about' | 'skills' | 'projects' | 'experience' | 'resume' | 'contact'
-
+export type SectionId = 'home' | 'projects' | 'experience' | 'skills' | 'about' | 'resume' | 'contact'
 export const sections: { id: SectionId; label: string }[] = [
   { id: 'home', label: 'Home' },
-  { id: 'about', label: 'About' },
-  { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
   { id: 'experience', label: 'Experience' },
-  { id: 'resume', label: 'Resume' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'about', label: 'About' },
   { id: 'contact', label: 'Contact' },
 ]
-
